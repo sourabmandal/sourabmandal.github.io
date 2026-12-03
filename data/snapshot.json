@@ -11,10 +11,12 @@
       "sources": [
         "Curated",
         "ORCID",
-        "Crossref"
+        "Crossref",
+        "OpenAlex"
       ],
       "date": "2026",
-      "code": 229883086
+      "code": 229883086,
+      "citations": 0
     },
     {
       "title": "A Many-Objective Optimized Folded Cross Regression Model (FCRM) with Unspecified Targets: A Critical Analysis",
@@ -27,9 +29,11 @@
       "source": "ORCID",
       "sources": [
         "ORCID",
-        "Crossref"
+        "Crossref",
+        "OpenAlex"
       ],
-      "authors": "Paramartha Dutta, Sourab Mandal, Rishita Mondal"
+      "authors": "Paramartha Dutta, Sourab Mandal, Rishita Mondal",
+      "citations": 0
     },
     {
       "title": "Solving Many-objective Pairwise Distance Optimization Problems Under Polygonal Constraints with Annealing- and Ant-Based Methods",
@@ -42,9 +46,11 @@
       "source": "ORCID",
       "sources": [
         "ORCID",
-        "Crossref"
+        "Crossref",
+        "OpenAlex"
       ],
-      "authors": "Aishwarya Kayal, Sourab Mandal, Kakali Datta, Paramartha Dutta"
+      "authors": "Aishwarya Kayal, Sourab Mandal, Kakali Datta, Paramartha Dutta",
+      "citations": 0
     },
     {
       "title": "Many-Objective Distance Optimization under Polygonal Constraints: An Evolutionary and Swarm Intelligence Perspective",
@@ -56,8 +62,11 @@
       "code": 205488493,
       "source": "ORCID",
       "sources": [
-        "ORCID"
-      ]
+        "ORCID",
+        "OpenAlex"
+      ],
+      "authors": "Aishwarya Kayal, Sourab Mandal, Kakali Datta, Paramartha Dutta",
+      "citations": 0
     },
     {
       "title": "Generating Multi-objective Fronts from Streamed Data Using Nested List",
@@ -70,10 +79,12 @@
       "sources": [
         "Curated",
         "ORCID",
-        "Crossref"
+        "Crossref",
+        "OpenAlex"
       ],
       "date": "2025",
-      "code": 173455145
+      "code": 173455145,
+      "citations": 3
     },
     {
       "title": "Checking Dominance Relation on Hardware Towards a Faster Multi-objective Optimization",
@@ -81,14 +92,16 @@
       "type": "Preprint",
       "year": 2024,
       "date": "2024-08-26",
-      "venue": "",
+      "venue": "TechRxiv",
       "code": 166236657,
       "source": "ORCID",
       "sources": [
         "ORCID",
-        "Crossref"
+        "Crossref",
+        "OpenAlex"
       ],
-      "authors": "Sourab Mandal, Paramartha Dutta, Kalyanmoy Deb"
+      "authors": "Sourab Mandal, Paramartha Dutta, Kalyanmoy Deb",
+      "citations": 0
     },
     {
       "title": "Decomposition into Multi-Objective Fronts: A Pivot-Based Deterministic Non-dominated Sorting Approach",
@@ -101,10 +114,12 @@
       "sources": [
         "Curated",
         "ORCID",
-        "Crossref"
+        "Crossref",
+        "OpenAlex"
       ],
       "date": "2024",
-      "code": 215461513
+      "code": 215461513,
+      "citations": 2
     },
     {
       "title": "DALR: A Dynamically Adjustable Linear Regression Model for Handling Stream Data",
@@ -116,8 +131,11 @@
       "code": 215461506,
       "source": "ORCID",
       "sources": [
-        "ORCID"
-      ]
+        "ORCID",
+        "OpenAlex"
+      ],
+      "authors": "Rishita Mondal, Sourab Mandal, Paramartha Dutta, Arindrajit Pal",
+      "citations": 0
     },
     {
       "title": "Multi-objective Non-overlapping Front Generation: A Pivot-Based Deterministic Non-dominated Sorting Approach",
@@ -130,10 +148,12 @@
       "sources": [
         "Curated",
         "ORCID",
-        "Crossref"
+        "Crossref",
+        "OpenAlex"
       ],
       "date": "2023",
-      "code": 147093521
+      "code": 147093521,
+      "citations": 4
     }
   ],
   "copyrights": [
@@ -286,7 +306,7 @@
       "date": "2024-08-26",
       "detected": null,
       "category": "Publication",
-      "description": "",
+      "description": "TechRxiv",
       "url": "publications.html",
       "pinned": false
     },
@@ -539,6 +559,107 @@
         "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
         "source": "Crossref"
       }
+    ],
+    "OpenAlex": [
+      {
+        "title": "Multi-objective Non-overlapping Front Generation: A Pivot-Based Deterministic Non-dominated Sorting Approach",
+        "doi": "10.1007/978-3-031-45170-6_58",
+        "type": "Conference",
+        "year": 2023,
+        "date": "2023-12-04",
+        "authors": "Sourab Mandal, Paramartha Dutta",
+        "venue": "Lecture notes in computer science",
+        "citations": 4,
+        "source": "OpenAlex"
+      },
+      {
+        "title": "Generating Multi-objective Fronts from Streamed Data Using Nested List",
+        "doi": "10.1007/978-3-031-78189-6_9",
+        "type": "Conference",
+        "year": 2024,
+        "date": "2024-12-11",
+        "authors": "Anup Mukherjee, Sourab Mandal, Paramartha Dutta",
+        "venue": "Lecture notes in computer science",
+        "citations": 3,
+        "source": "OpenAlex"
+      },
+      {
+        "title": "Decomposition into Multi-Objective Fronts: A Pivot-Based Deterministic Non-dominated Sorting Approach",
+        "doi": "10.1007/978-981-99-7711-6_5",
+        "type": "Conference",
+        "year": 2024,
+        "date": "2024-02-18",
+        "authors": "Sourab Mandal, Paramartha Dutta, Anirudha Ghosh",
+        "venue": "Smart innovation, systems and technologies",
+        "citations": 2,
+        "source": "OpenAlex"
+      },
+      {
+        "title": "Checking Dominance Relation on Hardware Towards a Faster Multi-objective Optimization",
+        "doi": "10.36227/techrxiv.172470803.31412444/v1",
+        "type": "Preprint",
+        "year": 2024,
+        "date": "2024-08-26",
+        "authors": "Sourab Mandal, Paramartha Dutta, Kalyanmoy Deb",
+        "venue": "TechRxiv",
+        "citations": 0,
+        "source": "OpenAlex"
+      },
+      {
+        "title": "DALR: A Dynamically Adjustable Linear Regression Model for Handling Stream Data",
+        "doi": "10.1109/c3it60531.2024.10829442",
+        "type": "Conference",
+        "year": 2024,
+        "date": "2024-09-28",
+        "authors": "Rishita Mondal, Sourab Mandal, Paramartha Dutta, Arindrajit Pal",
+        "venue": "International Conference on Computer, Communication, Control and Information Technology",
+        "citations": 0,
+        "source": "OpenAlex"
+      },
+      {
+        "title": "Many-Objective Distance Optimization under Polygonal Constraints: An Evolutionary and Swarm Intelligence Perspective",
+        "doi": "10.1109/icrcicn68210.2025.11364807",
+        "type": "Conference",
+        "year": 2025,
+        "date": "2025-12-20",
+        "authors": "Aishwarya Kayal, Sourab Mandal, Kakali Datta, Paramartha Dutta",
+        "venue": "International Conference on Research in Computational Intelligence and Communication Networks (ICRCICN)",
+        "citations": 0,
+        "source": "OpenAlex"
+      },
+      {
+        "title": "A Many-Objective Optimized Folded Cross Regression Model (FCRM) with Unspecified Targets: A Critical Analysis",
+        "doi": "10.1007/978-981-95-7908-2_3",
+        "type": "Book chapter",
+        "year": 2026,
+        "date": "2026-06-16",
+        "authors": "Paramartha Dutta, Sourab Mandal, Rishita Mondal",
+        "venue": "Genetic and evolutionary computation",
+        "citations": 0,
+        "source": "OpenAlex"
+      },
+      {
+        "title": "Solving Many-objective Pairwise Distance Optimization Problems Under Polygonal Constraints with Annealing- and Ant-Based Methods",
+        "doi": "10.1007/978-3-032-27711-4_29",
+        "type": "Conference",
+        "year": 2026,
+        "date": "2026-08-02",
+        "authors": "Aishwarya Kayal, Sourab Mandal, Kakali Datta, Paramartha Dutta",
+        "venue": "Lecture notes in networks and systems",
+        "citations": 0,
+        "source": "OpenAlex"
+      },
+      {
+        "title": "A KDTree Assisted Bounded Nested List Structure (BNLS-KD) for Online Non-Dominated Sorting in Multi/Many-Objective Framework",
+        "doi": "10.1109/tetci.2026.3738678",
+        "type": "Journal",
+        "year": 2026,
+        "date": "2026-01-01",
+        "authors": "Sourab Mandal, Paramartha Dutta, Arnabi Mukherjee, Kalyanmoy Deb",
+        "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+        "citations": 0,
+        "source": "OpenAlex"
+      }
     ]
   },
   "sources_status": {
@@ -551,7 +672,8 @@
       "last_success": "2026-12-03"
     },
     "OpenAlex": {
-      "state": "unavailable"
+      "state": "ok",
+      "last_success": "2026-12-03"
     }
   },
   "detected": {
