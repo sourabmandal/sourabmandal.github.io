@@ -192,9 +192,26 @@ const SITE_DATA = {
       "category": "Academic",
       "description": "Doctoral research and contributions",
       "url": "research.html"
+    },
+    {
+      "id": "c3it-2024-dalr",
+      "title": "DALR: A Dynamically Adjustable Linear Regression Model for Handling Stream Data",
+      "date": "2024-09",
+      "category": "Conference",
+      "description": "Presented at the 2024 4th International Conference on Computer, Communication, Control and Information Technology (C3IT), 28–29 September 2024, Academy of Technology, Aedconagar, West Bengal, India. Affiliation: Visva-Bharati, Santiniketan. Certificate of Appreciation received.",
+      "url": "recognition.html"
     }
   ],
   "updates": [
+    {
+      "id": "c3it-2024-dalr",
+      "title": "DALR: A Dynamically Adjustable Linear Regression Model for Handling Stream Data",
+      "date": "2024-09",
+      "category": "Conference",
+      "description": "Presented at the 2024 4th International Conference on Computer, Communication, Control and Information Technology (C3IT), 28–29 September 2024, Academy of Technology, Aedconagar, West Bengal, India. Affiliation: Visva-Bharati, Santiniketan. Certificate of Appreciation received.",
+      "url": "recognition.html",
+      "detected": "2026-12-03"
+    },
     {
       "id": "doi:10.1109/tetci.2026.3738678",
       "title": "A KDTree Assisted Bounded Nested List Structure (BNLS-KD) for Online Non-Dominated Sorting in Multi/Many-Objective Framework",
@@ -537,7 +554,9 @@ const SITE_DATA = {
       "state": "unavailable"
     }
   },
-  "detected": {},
+  "detected": {
+    "c3it-2024-dalr": "2026-12-03"
+  },
   "status": {
     "state": "ok",
     "last_success": "2026-12-03"
