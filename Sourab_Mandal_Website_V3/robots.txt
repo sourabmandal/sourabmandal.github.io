@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sourabmandal.github.io/sitemap.xml

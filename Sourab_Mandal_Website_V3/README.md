@@ -1,0 +1,3 @@
+# Sourab Mandal — Website V3
+
+Static multi-page site. Upload all extracted files and assets to the GitHub Pages root. Keep `.nojekyll`. Delete obsolete `config.js` if still present. No build step. Publication search and ORCID are on publications.html; saved records remain visible if JavaScript is disabled. Update static publication fallback and data.js together. Copyright and activity records are edited in their respective HTML pages. No admin login or database access. Revoke old Supabase anonymous write policies and rotate any exposed passwords independently. Original certificates are not included. Verify professional details, registration particulars and metrics before publishing.
