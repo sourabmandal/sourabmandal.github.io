@@ -1,0 +1,26 @@
+[
+  {
+    "id": "premi-2023",
+    "title": "PReMI 2023",
+    "date": "2023",
+    "category": "Conference",
+    "description": "Conference paper presentation",
+    "url": "recognition.html"
+  },
+  {
+    "id": "ichcsc-2023",
+    "title": "ICHCSC 2023",
+    "date": "2023",
+    "category": "Conference",
+    "description": "Conference paper presentation",
+    "url": "recognition.html"
+  },
+  {
+    "id": "pre-phd-seminar",
+    "title": "Pre-PhD seminar",
+    "date": "",
+    "category": "Academic",
+    "description": "Doctoral research and contributions",
+    "url": "research.html"
+  }
+]

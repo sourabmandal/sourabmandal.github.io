@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Logical Formulation of Pairwise Non-dominance Among Solutions in Multi-Objective Framework",
+    "registration": "L-140481/2024",
+    "date": "2024-01-04",
+    "contributors": "P. Dutta, S. Mandal"
+  },
+  {
+    "title": "A Linear Data Structure for Non-Dominated Sorting of Streamed Data Elements in a Multi-Objective Optimization Framework",
+    "registration": "L-144237/2024",
+    "date": "2024-02-26",
+    "contributors": "P. Dutta, A. Mukherjee, S. Mandal"
+  },
+  {
+    "title": "Multi-Objective Non-Dominated Sorting of Online Data: A Pivot-Based Approach",
+    "registration": "L-147374/2024",
+    "date": "2024-05-01",
+    "contributors": "P. Dutta, P. Mandal, S. Mandal"
+  },
+  {
+    "title": "Handling Stream Data Using Dynamically Adjustable Linear Regression",
+    "registration": "L-154354/2024",
+    "date": "2024-09-24",
+    "contributors": "P. Dutta, R. Mondal, S. Mandal"
+  },
+  {
+    "title": "Multi-objective Non-overlapping Front Generation: A Pivot-Based Deterministic Non-dominated Sorting Approach",
+    "registration": "L-155600/2024",
+    "date": "2024-10-22",
+    "contributors": "P. Dutta, S. Mandal"
+  }
+]
