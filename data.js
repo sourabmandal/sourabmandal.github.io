@@ -319,7 +319,7 @@ const SITE_DATA = {
   ],
   "status": {
     "state": "ok",
-    "last_success": "2026-12-03T13:16:06+00:00"
+    "last_success": "2026-12-03T13:22:44+00:00"
   },
   "remote": [
     {
