@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/sync_orcid.py
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
       - name: Save generated records
         run: |
           git config user.name 'github-actions[bot]'
@@ -34,7 +36,7 @@ jobs:
         run: |
           mkdir -p _site
           cp *.html *.css *.js *.xml robots.txt .nojekyll _site/
-          cp -r assets _site/
+          cp -r assets admin _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: '_site'
