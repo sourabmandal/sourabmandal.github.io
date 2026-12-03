@@ -61,6 +61,11 @@ def merge(curated,remote):
     if k not in ('source','sources') and hit.get(k) in (None,'',[]) and v not in (None,'',[]): hit[k]=v
    hit['sources']=list(dict.fromkeys(hit['sources']+[p.get('source','Manual')]))
  return sorted(out,key=lambda p:p.get('date') or str(p.get('year') or ''),reverse=True)
+def event_date(e):
+ d=str(e.get('date') or '')
+ return d if re.fullmatch(r'\d{4}(?:-\d{2}(?:-\d{2})?)?',d) else ''
+def event_order(e):
+ return (bool(e.get('pinned')),event_date(e))
 def build(offline=False):
  today=datetime.datetime.now(datetime.timezone.utc).date().isoformat(); old=read('snapshot.json',{}); manual=read('manual.json',{'publications':[],'copyrights':[],'events':[],'hidden':[]}); caches=old.get('caches',{'ORCID':old.get('remote',[])}); status=old.get('sources_status',{}); 
  for name,fn in [('ORCID',orcid),('Crossref',crossref),('OpenAlex',openalex)]:
@@ -83,12 +88,12 @@ def build(offline=False):
  for e in events:
   if old.get('events') and not any(x['id']==e['id'] for x in old['events']): detected[e['id']]=today
   updates.append({**e,'detected':detected.get(e['id'])})
- updates=[e for e in updates if e['id'] not in hidden]; updates.sort(key=lambda e:(bool(e.get('pinned')),max(e.get('date') or '',e.get('detected') or '')),reverse=True)
+ updates=[e for e in updates if e['id'] not in hidden]; updates.sort(key=event_order,reverse=True)
  snap=dict(publications=pubs,copyrights=copyrights,events=events,updates=updates,caches=caches,sources_status=status,detected=detected,status=status.get('ORCID',{'state':'not-synced','last_success':None}))
  write('snapshot.json',snap); (ROOT/'data.js').write_text('const SITE_DATA = '+json.dumps(snap,ensure_ascii=False,indent=2)+';\n')
  rss=ET.Element('rss',version='2.0'); channel=ET.SubElement(rss,'channel')
  for k,v in [('title','Sourab Mandal — News & Events'),('link',BASE),('description','Research and professional updates')]: ET.SubElement(channel,k).text=v
- for e in updates:
+ for e in sorted(updates,key=event_date,reverse=True):
   item=ET.SubElement(channel,'item'); ET.SubElement(item,'title').text=e['title']; ET.SubElement(item,'link').text=urllib.parse.urljoin(BASE,e['url']); ET.SubElement(item,'guid',isPermaLink='false').text=e['id']; ET.SubElement(item,'description').text=(e.get('date') or 'Date not specified')+' · '+e['category']+' · '+e.get('description','')
  ET.ElementTree(rss).write(ROOT/'feed.xml',encoding='utf-8',xml_declaration=True)
 if __name__=='__main__':
