@@ -17,3 +17,7 @@ The public works endpoint is checked for new and changed publication records. DO
 
 ## Security / privacy
 No admin password or Supabase dependency. Independently revoke old anonymous-write database policies and rotate previously exposed passwords. Original copyright PDFs are not included. Verify registration details and journal metrics before publishing. No private data should be committed.
+
+## V5 Classical Academic Edition
+
+V5 replaces the presentation layer with a traditional navy masthead, grouped navigation, passport-style portrait, dated news panel, academic timelines and a conceptual research illustration. The V4 data, Python synchronization and deployment workflow are retained. Upload the entire package (including `.github`) or replace the HTML, CSS, app.js and icon files in an existing V4 checkout; retaining the current generated data files avoids overwriting newer synchronized records. GitHub Pages must remain set to GitHub Actions.
