@@ -1,18 +1,24 @@
 [
   {
     "id": "premi-2023",
-    "title": "PReMI 2023",
-    "date": "2023",
+    "title": "Multi-objective Non-overlapping Front Generation: A Pivot-based Deterministic Non-dominated Sorting Approach",
+    "date": "2023-12-12",
+    "end_date": "2023-12-15",
     "category": "Conference",
-    "description": "Conference paper presentation",
+    "description": "Paper presented at PReMI 2023 — Tenth International Conference on Pattern Recognition and Machine Intelligence, Indian Statistical Institute, Kolkata. Affiliation: Visva-Bharati University, Santiniketan.",
+    "certificate_type": "Certificate of Participation",
+    "certificate": "assets/certificates/presentations/2023-premi-pnds.webp",
     "url": "recognition.html"
   },
   {
     "id": "ichcsc-2023",
-    "title": "ICHCSC 2023",
-    "date": "2023",
+    "title": "Decomposition into Multi-Objective Fronts: A Pivot-based Deterministic Non-dominated Sorting Approach",
+    "date": "2023-07-05",
+    "end_date": "2023-07-06",
     "category": "Conference",
-    "description": "Conference paper presentation",
+    "description": "Paper presented at ICHCSC 2023 — 2nd International Conference on Human-Centric Smart Computing, organized by the Department of Computer Application, University of Engineering & Management, Jaipur.",
+    "certificate_type": "Certificate of Paper Presentation",
+    "certificate": "assets/certificates/presentations/2023-ichcsc-pnds.webp",
     "url": "recognition.html"
   },
   {
@@ -26,9 +32,12 @@
   {
     "id": "c3it-2024-dalr",
     "title": "DALR: A Dynamically Adjustable Linear Regression Model for Handling Stream Data",
-    "date": "2024-09",
+    "date": "2024-09-28",
+    "end_date": "2024-09-29",
     "category": "Conference",
-    "description": "Presented at the 2024 4th International Conference on Computer, Communication, Control and Information Technology (C3IT), 28–29 September 2024, Academy of Technology, Aedconagar, West Bengal, India. Affiliation: Visva-Bharati, Santiniketan. Certificate of Appreciation received.",
+    "description": "Paper presented at C3IT 2024 — 4th International Conference on Computer, Communication, Control and Information Technology, Academy of Technology, Aedconagar, West Bengal, India. Affiliation: Visva-Bharati, Santiniketan.",
+    "certificate_type": "Certificate of Appreciation",
+    "certificate": "assets/certificates/presentations/2024-c3it-dalr.webp",
     "url": "recognition.html"
   }
 ]
