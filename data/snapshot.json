@@ -683,15 +683,15 @@
   "sources_status": {
     "ORCID": {
       "state": "ok",
-      "last_success": "2026-12-05"
+      "last_success": "2026-12-06"
     },
     "Crossref": {
       "state": "ok",
-      "last_success": "2026-12-05"
+      "last_success": "2026-12-06"
     },
     "OpenAlex": {
       "state": "ok",
-      "last_success": "2026-12-05"
+      "last_success": "2026-12-06"
     }
   },
   "detected": {
@@ -699,6 +699,6 @@
   },
   "status": {
     "state": "ok",
-    "last_success": "2026-12-05"
+    "last_success": "2026-12-06"
   }
 }
