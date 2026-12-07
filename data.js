@@ -683,15 +683,15 @@ const SITE_DATA = {
   "sources_status": {
     "ORCID": {
       "state": "ok",
-      "last_success": "2026-12-06"
+      "last_success": "2026-12-07"
     },
     "Crossref": {
       "state": "ok",
-      "last_success": "2026-12-06"
+      "last_success": "2026-12-07"
     },
     "OpenAlex": {
       "state": "ok",
-      "last_success": "2026-12-06"
+      "last_success": "2026-12-07"
     }
   },
   "detected": {
@@ -699,6 +699,6 @@ const SITE_DATA = {
   },
   "status": {
     "state": "ok",
-    "last_success": "2026-12-06"
+    "last_success": "2026-12-07"
   }
 };
