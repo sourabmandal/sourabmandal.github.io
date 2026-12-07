@@ -36,6 +36,7 @@ jobs:
         run: |
           mkdir -p _site
           cp *.html *.css *.js *.xml robots.txt .nojekyll _site/
+          cp favicon.ico favicon.png apple-touch-icon.png _site/
           cp -r assets admin _site/
       - uses: actions/upload-pages-artifact@v3
         with:
